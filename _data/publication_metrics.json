@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-07",
+  "refreshed_at": "2026-12-08",
   "publications": {
     "beyond-correlations-2025": {
       "openalex": {
@@ -69,17 +69,17 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4401548252",
-        "count": 280,
+        "count": 282,
         "url": "https://openalex.org/W4401548252",
-        "fetched_at": "2026-12-07T19:07:38Z",
+        "fetched_at": "2026-12-08T19:24:34Z",
         "status": "ok"
       },
       "semantic_scholar": {
         "provider": "Semantic Scholar",
         "id": "01400b34d1ff8c176d46c139118a91760e96b889",
-        "count": 211,
+        "count": 228,
         "url": "https://www.semanticscholar.org/paper/01400b34d1ff8c176d46c139118a91760e96b889",
-        "fetched_at": "2026-10-19T13:05:13Z",
+        "fetched_at": "2026-12-08T19:24:35Z",
         "status": "ok"
       }
     },
@@ -537,9 +537,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W2783380896",
-        "count": 757,
+        "count": 749,
         "url": "https://openalex.org/W2783380896",
-        "fetched_at": "2026-12-07T19:08:58Z",
+        "fetched_at": "2026-12-08T19:25:59Z",
         "status": "ok"
       },
       "semantic_scholar": {
