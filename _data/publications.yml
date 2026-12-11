@@ -31,9 +31,9 @@
   openalex_id: "W4416186950"
   title: "Beyond Correlations: The Necessity and the Challenges of Causal AI"
   authors: ["V. K. Chauhan", "D. S. Dhami", "B. Gao", "X. Wang", "L. Clifton", "D. A. Clifton"]
-  year: 2025
-  venue: "TechRxiv"
-  publication_type: "Preprint"
+  year: 2026
+  venue: "Machine Intelligence Research (Springer; in press)"
+  publication_type: "Journal article"
   themes: ["Causal AI", "Personalised treatments", "AI in healthcare"]
   featured: true
   featured_order: 2
