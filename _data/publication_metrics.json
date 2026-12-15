@@ -1,13 +1,13 @@
 {
-  "refreshed_at": "2026-12-11",
+  "refreshed_at": "2026-12-15",
   "publications": {
     "beyond-correlations-2025": {
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4413273616",
-        "count": 9,
+        "count": 10,
         "url": "https://openalex.org/W4413273616",
-        "fetched_at": "2026-11-26T18:09:42Z",
+        "fetched_at": "2026-12-15T01:27:09Z",
         "status": "ok"
       }
     },
@@ -51,9 +51,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W7075995894",
-        "count": 20,
+        "count": 21,
         "url": "https://openalex.org/W7075995894",
-        "fetched_at": "2026-11-26T18:09:52Z",
+        "fetched_at": "2026-12-15T01:27:25Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -69,9 +69,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4401548252",
-        "count": 285,
+        "count": 289,
         "url": "https://openalex.org/W4401548252",
-        "fetched_at": "2026-12-11T10:38:12Z",
+        "fetched_at": "2026-12-15T01:27:29Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -113,9 +113,9 @@
       "semantic_scholar": {
         "provider": "Semantic Scholar",
         "id": "063409611ca46044b0a8966e71b7cc4dadab5c8a",
-        "count": 12,
+        "count": 13,
         "url": "https://www.semanticscholar.org/paper/063409611ca46044b0a8966e71b7cc4dadab5c8a",
-        "fetched_at": "2026-09-06T09:34:56Z",
+        "fetched_at": "2026-12-15T01:27:40Z",
         "status": "ok"
       }
     },
@@ -249,9 +249,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4385571400",
-        "count": 11,
+        "count": 14,
         "url": "https://openalex.org/W4385571400",
-        "fetched_at": "2026-12-11T10:38:44Z",
+        "fetched_at": "2026-12-15T01:28:04Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -285,9 +285,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4322760336",
-        "count": 39,
+        "count": 38,
         "url": "https://openalex.org/W4322760336",
-        "fetched_at": "2026-12-11T10:38:50Z",
+        "fetched_at": "2026-12-15T01:28:12Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -429,9 +429,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W3157854712",
-        "count": 42,
+        "count": 43,
         "url": "https://openalex.org/W3157854712",
-        "fetched_at": "2026-11-26T18:11:01Z",
+        "fetched_at": "2026-12-15T01:28:33Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -483,9 +483,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W3093043495",
-        "count": 62,
+        "count": 60,
         "url": "https://openalex.org/W3093043495",
-        "fetched_at": "2026-11-26T18:11:12Z",
+        "fetched_at": "2026-12-15T01:28:44Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -509,9 +509,9 @@
       "semantic_scholar": {
         "provider": "Semantic Scholar",
         "id": "6d215fa6265cd08d7b11f0f2af23e4f4e63c720d",
-        "count": 13,
+        "count": 12,
         "url": "https://www.semanticscholar.org/paper/6d215fa6265cd08d7b11f0f2af23e4f4e63c720d",
-        "fetched_at": "2026-10-19T13:06:35Z",
+        "fetched_at": "2026-12-15T01:28:48Z",
         "status": "ok"
       }
     },
@@ -537,9 +537,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W2783380896",
-        "count": 751,
+        "count": 756,
         "url": "https://openalex.org/W2783380896",
-        "fetched_at": "2026-12-11T10:39:34Z",
+        "fetched_at": "2026-12-15T01:28:52Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -627,9 +627,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W7204167173",
-        "count": 0,
+        "count": 1,
         "url": "https://openalex.org/W7204167173",
-        "fetched_at": "2026-08-31T13:42:55Z",
+        "fetched_at": "2026-12-15T01:27:21Z",
         "status": "ok"
       }
     },
@@ -645,9 +645,9 @@
       "semantic_scholar": {
         "provider": "Semantic Scholar",
         "id": "ba8c145dc3ad6c6a0deb8f656032de3ae62a8ad7",
-        "count": 0,
+        "count": 1,
         "url": "https://www.semanticscholar.org/paper/ba8c145dc3ad6c6a0deb8f656032de3ae62a8ad7",
-        "fetched_at": "2026-11-26T18:09:42Z",
+        "fetched_at": "2026-12-15T01:27:09Z",
         "status": "ok"
       }
     }
