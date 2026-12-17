@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-15",
+  "refreshed_at": "2026-12-17",
   "publications": {
     "beyond-correlations-2025": {
       "openalex": {
@@ -23,9 +23,9 @@
       "semantic_scholar": {
         "provider": "Semantic Scholar",
         "id": "5f1b9bd3b0f59c84ddc8497d2c3786278cb51a00",
-        "count": 2,
+        "count": 3,
         "url": "https://www.semanticscholar.org/paper/5f1b9bd3b0f59c84ddc8497d2c3786278cb51a00",
-        "fetched_at": "2026-08-26T13:56:03Z",
+        "fetched_at": "2026-12-17T09:37:12Z",
         "status": "ok"
       }
     },
@@ -69,9 +69,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4401548252",
-        "count": 289,
+        "count": 292,
         "url": "https://openalex.org/W4401548252",
-        "fetched_at": "2026-12-15T01:27:29Z",
+        "fetched_at": "2026-12-17T09:37:28Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -105,9 +105,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4396624917",
-        "count": 20,
+        "count": 21,
         "url": "https://openalex.org/W4396624917",
-        "fetched_at": "2026-11-09T16:08:43Z",
+        "fetched_at": "2026-12-17T09:37:36Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -131,9 +131,9 @@
       "semantic_scholar": {
         "provider": "Semantic Scholar",
         "id": "c6b30fb9799602bf4dfd68fdcf16333cb2b7ff18",
-        "count": 4,
+        "count": 5,
         "url": "https://www.semanticscholar.org/paper/c6b30fb9799602bf4dfd68fdcf16333cb2b7ff18",
-        "fetched_at": "2026-09-28T13:48:02Z",
+        "fetched_at": "2026-12-17T09:37:38Z",
         "status": "ok"
       }
     },
@@ -185,9 +185,9 @@
       "semantic_scholar": {
         "provider": "Semantic Scholar",
         "id": "d37ae168d0b5a8fdc57bdde0f35e9cf60406ad61",
-        "count": 52,
+        "count": 54,
         "url": "https://www.semanticscholar.org/paper/d37ae168d0b5a8fdc57bdde0f35e9cf60406ad61",
-        "fetched_at": "2026-10-26T12:54:23Z",
+        "fetched_at": "2026-12-17T09:37:46Z",
         "status": "ok"
       }
     },
@@ -303,9 +303,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W4313305217",
-        "count": 19,
+        "count": 20,
         "url": "https://openalex.org/W4313305217",
-        "fetched_at": "2026-11-26T18:10:38Z",
+        "fetched_at": "2026-12-17T09:38:10Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -537,9 +537,9 @@
       "openalex": {
         "provider": "OpenAlex",
         "id": "W2783380896",
-        "count": 756,
+        "count": 757,
         "url": "https://openalex.org/W2783380896",
-        "fetched_at": "2026-12-15T01:28:52Z",
+        "fetched_at": "2026-12-17T09:38:51Z",
         "status": "ok"
       },
       "semantic_scholar": {
@@ -648,6 +648,16 @@
         "count": 1,
         "url": "https://www.semanticscholar.org/paper/ba8c145dc3ad6c6a0deb8f656032de3ae62a8ad7",
         "fetched_at": "2026-12-15T01:27:09Z",
+        "status": "ok"
+      }
+    },
+    "afacs-risk-scores-2025": {
+      "openalex": {
+        "provider": "OpenAlex",
+        "id": "W7252580807",
+        "count": 0,
+        "url": "https://openalex.org/W7252580807",
+        "fetched_at": "2026-12-17T09:37:20Z",
         "status": "ok"
       }
     }
