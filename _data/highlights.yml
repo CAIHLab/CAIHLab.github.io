@@ -6,6 +6,20 @@
   url: "https://www.techrxiv.org/doi/full/10.36227/techrxiv.175554759.96327720"
   link_label: "Read the preprint"
 
+- title: "Welcoming Ameena Fatima to CAIH Lab"
+  category: "Lab news"
+  year: 2026
+  date_label: "December 2026"
+  text: "Ameena Fatima will join CAIH Lab as a part-time MPhil student in January 2027. She works at NHS 24 and will undertake the project “Evaluation of Ambient AI Summarisation in NHS 24” through the University of Strathclyde’s The Future Hospital & Beyond Its Walls MPhil scheme, supervised by Dr Vinod Kumar Chauhan and Prof. Roma Maguire."
+
+- title: "AFACS prediction study published in The Lancet Digital Health"
+  category: "Publications"
+  year: 2026
+  date_label: "December 2026"
+  text: "Our paper, “Clinical prediction models for new-onset atrial fibrillation after cardiac surgery: a multicentre development and prospective external validation study”, has been published in The Lancet Digital Health."
+  url: "https://www.sciencedirect.com/science/article/pii/S2589750026000889"
+  link_label: "Read the paper"
+
 - title: "Beyond Correlations: Causal AI for Personalised Treatments"
   category: "Talks"
   year: 2026
@@ -53,14 +67,6 @@
   detail: "This sole-authored commentary examines the roles of causal and non-causal prediction models in precision psychiatry. It argues that the appropriate modelling approach should be guided by the clinical need, the claims being made and the assumptions that can be justified transparently."
   url: "https://doi.org/10.1192/bjp.2026.10831"
   link_label: "Read the commentary"
-
-- title: "AFACS prediction study published in The Lancet Digital Health"
-  category: "Publications"
-  year: 2026
-  date_label: "December 2026"
-  text: "Our paper, “Clinical prediction models for new-onset atrial fibrillation after cardiac surgery: a multicentre development and prospective external validation study”, has been published in The Lancet Digital Health."
-  url: "https://www.sciencedirect.com/science/article/pii/S2589750026000889"
-  link_label: "Read the paper"
 
 - title: "A Practical Tutorial on Agentic AI"
   category: "Publications"
