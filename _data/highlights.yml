@@ -54,6 +54,14 @@
   url: "https://doi.org/10.1192/bjp.2026.10831"
   link_label: "Read the commentary"
 
+- title: "AFACS prediction study published in The Lancet Digital Health"
+  category: "Publications"
+  year: 2026
+  date_label: "December 2026"
+  text: "Our paper, “Clinical prediction models for new-onset atrial fibrillation after cardiac surgery: a multicentre development and prospective external validation study”, has been published in The Lancet Digital Health."
+  url: "https://www.sciencedirect.com/science/article/pii/S2589750026000889"
+  link_label: "Read the paper"
+
 - title: "A Practical Tutorial on Agentic AI"
   category: "Publications"
   year: 2026

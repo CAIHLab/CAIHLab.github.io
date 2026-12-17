@@ -101,14 +101,17 @@
   featured: false
 
 - id: afacs-risk-scores-2025
-  identifier_status: "unresolved"
-  title: "Clinical prediction of Atrial Fibrillation after Cardiac Surgery: the AFACS risk scores"
-  authors: ["Benjamin O´Brien", "Oliver Redfern", "Jonathan Bedford", "Stephen Gerry", "V. K. Chauhan", "Rachel Henning", "Rui Providência", "…", "Peter Watkinson"]
-  year: 2025
-  venue: "Under review"
-  publication_type: "Manuscript"
+  identifier_status: "verified"
+  doi: "10.1016/j.landig.2026.101065"
+  title: "Clinical prediction models for new-onset atrial fibrillation after cardiac surgery: a multicentre development and prospective external validation study"
+  authors: ["B. O'Brien", "O. C. Redfern", "J. P. Bedford", "S. Gerry", "V. K. Chauhan", "R. Henning", "R. Providência", "et al."]
+  year: 2026
+  venue: "The Lancet Digital Health"
+  publication_type: "Journal article"
   themes: ["AI in healthcare"]
   featured: false
+  links:
+    paper: "https://www.sciencedirect.com/science/article/pii/S2589750026000889"
 
 - id: dynamic-inter-treatment-sharing-2024
   identifier_status: "fallback"
