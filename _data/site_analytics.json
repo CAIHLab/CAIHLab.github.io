@@ -1,12 +1,12 @@
 {
   "tracking_since": "12 November 2026",
   "tracking_start": "2026-11-12",
-  "updated": "20 December 2026",
-  "period_end": "2026-12-19",
-  "visits": 308,
-  "page_views": 672,
-  "visits_display": "308",
-  "page_views_display": "672",
+  "updated": "21 December 2026",
+  "period_end": "2026-12-20",
+  "visits": 326,
+  "page_views": 700,
+  "visits_display": "326",
+  "page_views_display": "700",
   "daily": {
     "2026-11-12": {
       "visits": 20,
@@ -302,46 +302,57 @@
       "countries": {
         "GB": 4
       }
+    },
+    "2026-12-20": {
+      "visits": 18,
+      "page_views": 28,
+      "countries": {
+        "CN": 8,
+        "GB": 8,
+        "RU": 1,
+        "US": 1
+      }
     }
   },
-  "countries_reached": 10,
+  "countries_reached": 11,
   "countries": [
     {
       "name": "GB",
-      "visits": 219,
+      "visits": 227,
       "percentage": 100.0
     },
     {
       "name": "CN",
-      "visits": 40,
-      "percentage": 18.3
+      "visits": 48,
+      "percentage": 21.1
     },
     {
       "name": "US",
-      "visits": 24,
+      "visits": 25,
       "percentage": 11.0
     },
     {
       "name": "IN",
       "visits": 16,
-      "percentage": 7.3
+      "percentage": 7.0
     },
     {
       "name": "Other countries",
-      "visits": 9,
-      "percentage": 4.1
+      "visits": 10,
+      "percentage": 4.4
     }
   ],
   "country_totals": {
     "BR": 1,
-    "CN": 40,
+    "CN": 48,
     "EC": 1,
-    "GB": 219,
+    "GB": 227,
     "IL": 1,
     "IN": 16,
     "NG": 3,
     "PE": 1,
+    "RU": 1,
     "SE": 2,
-    "US": 24
+    "US": 25
   }
 }
