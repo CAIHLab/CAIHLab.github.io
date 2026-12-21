@@ -32,7 +32,7 @@ permalink: /statistics/
     </li>
     {% endfor %}
   </ol>
-  <p class="small-text">Only countries with at least five recorded visits are shown separately. Lower counts are grouped under “Other countries”.</p>
+  <p class="small-text">All countries with recorded visits are shown.</p>
   {% else %}
   <p class="statistics-pending">Statistics are now being collected. Aggregated totals and the country breakdown will appear here after the first data update.</p>
   {% endif %}

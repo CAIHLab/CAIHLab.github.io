@@ -317,29 +317,59 @@
   "countries_reached": 11,
   "countries": [
     {
-      "name": "GB",
+      "name": "United Kingdom",
       "visits": 227,
       "percentage": 100.0
     },
     {
-      "name": "CN",
+      "name": "China",
       "visits": 48,
       "percentage": 21.1
     },
     {
-      "name": "US",
+      "name": "United States",
       "visits": 25,
       "percentage": 11.0
     },
     {
-      "name": "IN",
+      "name": "India",
       "visits": 16,
       "percentage": 7.0
     },
     {
-      "name": "Other countries",
-      "visits": 10,
-      "percentage": 4.4
+      "name": "Nigeria",
+      "visits": 3,
+      "percentage": 1.3
+    },
+    {
+      "name": "Sweden",
+      "visits": 2,
+      "percentage": 0.9
+    },
+    {
+      "name": "Brazil",
+      "visits": 1,
+      "percentage": 0.4
+    },
+    {
+      "name": "Ecuador",
+      "visits": 1,
+      "percentage": 0.4
+    },
+    {
+      "name": "Israel",
+      "visits": 1,
+      "percentage": 0.4
+    },
+    {
+      "name": "Peru",
+      "visits": 1,
+      "percentage": 0.4
+    },
+    {
+      "name": "Russia",
+      "visits": 1,
+      "percentage": 0.4
     }
   ],
   "country_totals": {

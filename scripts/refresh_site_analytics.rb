@@ -9,8 +9,7 @@ require "uri"
 API_URL = URI("https://api.cloudflare.com/client/v4/graphql")
 DATA_PATH = "_data/site_analytics.json"
 HOSTNAME = "caihlab.github.io"
-MIN_PUBLIC_COUNTRY_VISITS = 5
-MAX_PUBLIC_COUNTRIES = 10
+ISO_COUNTRY_NAMES_PATH = "/usr/share/zoneinfo/iso3166.tab"
 
 QUERY = <<~GRAPHQL
   query SiteAnalytics($accountTag: string!, $start: Date!, $end: Date!, $host: string!) {
@@ -67,17 +66,34 @@ def cloudflare_query(token, account_id, start_date, end_date)
   accounts.first
 end
 
+def country_names
+  @country_names ||= begin
+    names = {}
+    if File.file?(ISO_COUNTRY_NAMES_PATH)
+      File.foreach(ISO_COUNTRY_NAMES_PATH) do |line|
+        next if line.start_with?("#") || line.strip.empty?
+
+        code, name = line.chomp.split("\t", 2)
+        names[code] = name if code && name
+      end
+    end
+    names["GB"] = "United Kingdom"
+    names
+  end
+end
+
+def country_display_name(code)
+  country_names.fetch(code, code)
+end
+
 def public_country_rows(country_totals)
-  ranked = country_totals.sort_by { |name, visits| [-visits, name] }
-  shown = ranked.select { |_name, visits| visits >= MIN_PUBLIC_COUNTRY_VISITS }.first(MAX_PUBLIC_COUNTRIES)
-  shown_names = shown.map(&:first)
-  other_visits = ranked.reject { |name, _visits| shown_names.include?(name) }.sum(&:last)
-  shown << ["Other countries", other_visits] if other_visits.positive?
+  shown = country_totals.select { |_name, visits| visits.positive? }
+                        .sort_by { |name, visits| [-visits, name] }
 
   largest = shown.map(&:last).max.to_i
   shown.map do |name, visits|
     {
-      "name" => name,
+      "name" => country_display_name(name),
       "visits" => visits,
       "percentage" => largest.positive? ? ((visits.to_f / largest) * 100).round(1) : 0
     }
