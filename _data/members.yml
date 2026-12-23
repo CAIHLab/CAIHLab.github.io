@@ -54,9 +54,73 @@
     - >-
       I completed my PhD in optimisation for large-scale machine learning at Panjab University, Chandigarh, supported by the University Grants Commission’s Junior and Senior Research Fellowships. I was born and brought up in a small village in Hamirpur, Himachal Pradesh, India.
     - >-
-      I actively contribute to the research community and have reviewed more than 200 articles for over 50 international journals and conferences. I am a Senior Member of IEEE, a professional member of ACM, and a lifetime member of the Computer Society of India and the Indian Society for Technical Education.
+      I am a Senior Member of IEEE, a professional member of ACM, and a lifetime member of the Computer Society of India and the Indian Society for Technical Education.
     - >-
       I welcome enquiries from motivated MSc (Research) and PhD students, as well as collaborations with academic, clinical and industry partners.
+  peer_review:
+    summary: "The supplied Web of Science records document peer review of nearly 200 manuscripts across more than 50 journals and conferences."
+    profile: "https://www.webofscience.com/wos/author/record/O-5926-2018"
+    journals:
+      - { name: "ACM Transactions on Asian and Low-Resource Language Information Processing", url: "https://dl.acm.org/journal/tallip" }
+      - { name: "ACM Transactions on Computing for Healthcare", url: "https://dl.acm.org/journal/health" }
+      - { name: "ACM Transactions on Knowledge Discovery from Data", url: "https://dl.acm.org/journal/TKDD" }
+      - { name: "Applied Artificial Intelligence", url: "https://www.tandfonline.com/journals/uaai20" }
+      - { name: "Applied Computing and Informatics", url: "https://www.emeraldgrouppublishing.com/journal/aci" }
+      - { name: "Applied Intelligence", url: "https://link.springer.com/journal/10489" }
+      - { name: "Artificial Intelligence in Medicine", url: "https://www.sciencedirect.com/journal/artificial-intelligence-in-medicine" }
+      - { name: "Artificial Intelligence Review", url: "https://link.springer.com/journal/10462" }
+      - { name: "BioMed Research International", url: "https://onlinelibrary.wiley.com/journal/2738" }
+      - { name: "Computational Intelligence", url: "https://onlinelibrary.wiley.com/journal/14678640" }
+      - { name: "Computer Science Review", url: "https://www.sciencedirect.com/journal/computer-science-review" }
+      - { name: "Computers & Industrial Engineering", url: "https://www.sciencedirect.com/journal/computers-and-industrial-engineering" }
+      - { name: "Computers in Biology and Medicine", url: "https://www.sciencedirect.com/journal/computers-in-biology-and-medicine" }
+      - { name: "Data in Brief", url: "https://www.sciencedirect.com/journal/data-in-brief" }
+      - { name: "Expert Systems with Applications", url: "https://www.sciencedirect.com/journal/expert-systems-with-applications" }
+      - { name: "Frontiers in Artificial Intelligence", url: "https://www.frontiersin.org/journals/artificial-intelligence" }
+      - { name: "Frontiers in Big Data", url: "https://www.frontiersin.org/journals/big-data" }
+      - { name: "Frontiers in Cardiovascular Medicine", url: "https://www.frontiersin.org/journals/cardiovascular-medicine" }
+      - { name: "Frontiers in Digital Health", url: "https://www.frontiersin.org/journals/digital-health" }
+      - { name: "Frontiers in Neuroinformatics", url: "https://www.frontiersin.org/journals/neuroinformatics" }
+      - { name: "IEEE Journal of Biomedical and Health Informatics", url: "https://www.embs.org/jbhi/" }
+      - { name: "IEEE Open Journal of the Computer Society", url: "https://www.computer.org/csdl/journal/oj" }
+      - { name: "IEEE Transactions on Knowledge and Data Engineering", url: "https://www.computer.org/csdl/journal/tk" }
+      - { name: "IEEE Transactions on Neural Networks and Learning Systems", url: "https://cis.ieee.org/publications/t-neural-networks-and-learning-systems" }
+      - { name: "IEEE Transactions on Pattern Analysis and Machine Intelligence", url: "https://www.computer.org/csdl/journal/tp" }
+      - { name: "IET Image Processing", url: "https://digital-library.theiet.org/content/journals/iet-ipr" }
+      - { name: "International Journal of Artificial Intelligence in Healthcare", url: "https://www.inderscience.com/jhome.php?jcode=ijaih" }
+      - { name: "International Journal of Computer Vision", url: "https://link.springer.com/journal/11263" }
+      - { name: "International Journal of Machine Learning and Cybernetics", url: "https://link.springer.com/journal/13042" }
+      - { name: "International Journal of Medical Engineering and Informatics", url: "https://www.inderscience.com/jhome.php?jcode=IJMEI" }
+      - { name: "International Journal of Production Research", url: "https://www.tandfonline.com/toc/tprs20/current" }
+      - { name: "JMIR AI", url: "https://ai.jmir.org/" }
+      - { name: "JMIR Medical Informatics", url: "https://medinform.jmir.org/" }
+      - { name: "JMIR Public Health and Surveillance", url: "https://publichealth.jmir.org/" }
+      - { name: "Journal of Machine Learning Research", url: "https://jmlr.org/" }
+      - { name: "Journal of Medical Internet Research", url: "https://www.jmir.org/" }
+      - { name: "Machine Learning with Applications", url: "https://www.sciencedirect.com/journal/machine-learning-with-applications" }
+      - { name: "Machine Learning", url: "https://link.springer.com/journal/10994" }
+      - { name: "Multimedia Tools and Applications", url: "https://link.springer.com/journal/11042" }
+      - { name: "National Academy Science Letters", url: "https://link.springer.com/journal/40009" }
+      - { name: "Neural Processing Letters", url: "https://link.springer.com/journal/11063" }
+      - { name: "npj Digital Medicine", url: "https://www.nature.com/npjdigitalmed/" }
+      - { name: "PLOS Digital Health", url: "https://journals.plos.org/digitalhealth/" }
+      - { name: "PLOS ONE", url: "https://journals.plos.org/plosone/" }
+      - { name: "Supply Chain Analytics", url: "https://www.sciencedirect.com/journal/supply-chain-analytics" }
+      - { name: "Transactions on Machine Learning Research", url: "https://jmlr.org/tmlr/" }
+      - { name: "Web Intelligence", url: "https://content.iospress.com/journals/web-intelligence" }
+    conferences:
+      - { name: "NeurIPS", years: "2022–2026", url: "https://nips.cc/" }
+      - { name: "ICML", years: "2024–2025", url: "https://icml.cc/" }
+      - { name: "ICLR", years: "2023, 2025", url: "https://iclr.cc/" }
+      - { name: "AAAI", years: "2024", url: "https://aaai.org/conference/aaai/" }
+      - { name: "AISTATS", years: "2022", url: "https://aistats.org/" }
+      - { name: "MLHC", years: "2023–2024", url: "https://mlhc.org/" }
+      - { name: "ML4H", years: "2022–2023", url: "https://ml4health.github.io/" }
+      - { name: "CHIL", years: "2024", url: "https://chilconference.org/" }
+      - { name: "IEEE BHI", years: "2022–2023", url: "https://bhi-bsn-2022.org/" }
+      - { name: "LOD", years: "2021–2022", url: "https://lod2021.icas.cc/" }
+      - { name: "ACML", years: "2021", url: "https://www.acml-conf.org/" }
+      - { name: "IEEE ICMLA", years: "2021–2023", url: "https://www.icmla-conference.org/" }
   editorial_roles:
     - role: "Associate Editor"
       outlets: "PLOS Digital Health · BMC BioData Mining"
