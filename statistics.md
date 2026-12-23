@@ -27,7 +27,7 @@ permalink: /statistics/
   <ol class="country-statistics">
     {% for country in analytics.countries %}
     <li>
-      <div class="country-statistics-label"><span>{{ country.name }}</span><strong>{{ country.visits }} {% if country.visits == 1 %}visit{% else %}visits{% endif %} · {{ country.percentage }}%</strong></div>
+      <div class="country-statistics-label"><span>{{ country.name }}</span></div>
       <div class="country-statistics-track" aria-hidden="true"><span style="width: {{ country.percentage }}%"></span></div>
     </li>
     {% endfor %}
