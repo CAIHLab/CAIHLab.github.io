@@ -58,8 +58,21 @@
     - >-
       I welcome enquiries from motivated MSc (Research) and PhD students, as well as collaborations with academic, clinical and industry partners.
   peer_review:
-    summary: "The supplied Web of Science records document peer review of nearly 200 manuscripts across more than 50 journals and conferences."
+    summary: "The supplied Web of Science records document peer review of over 200 manuscripts across more than 50 journals and conferences."
     profile: "https://www.webofscience.com/wos/author/record/O-5926-2018"
+    conferences:
+      - { name: "NeurIPS", years: "2022–2026", url: "https://nips.cc/" }
+      - { name: "ICML", years: "2024–2025", url: "https://icml.cc/" }
+      - { name: "ICLR", years: "2023, 2025", url: "https://iclr.cc/" }
+      - { name: "AAAI", years: "2024", url: "https://aaai.org/conference/aaai/" }
+      - { name: "AISTATS", years: "2022", url: "https://aistats.org/" }
+      - { name: "MLHC", years: "2023–2024", url: "https://mlhc.org/" }
+      - { name: "ML4H", years: "2022–2023", url: "https://ml4health.github.io/" }
+      - { name: "CHIL", years: "2024", url: "https://chilconference.org/" }
+      - { name: "IEEE BHI", years: "2022–2023", url: "https://bhi-bsn-2022.org/" }
+      - { name: "LOD", years: "2021–2022", url: "https://lod2021.icas.cc/" }
+      - { name: "ACML", years: "2021", url: "https://www.acml-conf.org/" }
+      - { name: "IEEE ICMLA", years: "2021–2023", url: "https://www.icmla-conference.org/" }
     journals:
       - { name: "ACM Transactions on Asian and Low-Resource Language Information Processing", url: "https://dl.acm.org/journal/tallip" }
       - { name: "ACM Transactions on Computing for Healthcare", url: "https://dl.acm.org/journal/health" }
@@ -108,19 +121,6 @@
       - { name: "Supply Chain Analytics", url: "https://www.sciencedirect.com/journal/supply-chain-analytics" }
       - { name: "Transactions on Machine Learning Research", url: "https://jmlr.org/tmlr/" }
       - { name: "Web Intelligence", url: "https://content.iospress.com/journals/web-intelligence" }
-    conferences:
-      - { name: "NeurIPS", years: "2022–2026", url: "https://nips.cc/" }
-      - { name: "ICML", years: "2024–2025", url: "https://icml.cc/" }
-      - { name: "ICLR", years: "2023, 2025", url: "https://iclr.cc/" }
-      - { name: "AAAI", years: "2024", url: "https://aaai.org/conference/aaai/" }
-      - { name: "AISTATS", years: "2022", url: "https://aistats.org/" }
-      - { name: "MLHC", years: "2023–2024", url: "https://mlhc.org/" }
-      - { name: "ML4H", years: "2022–2023", url: "https://ml4health.github.io/" }
-      - { name: "CHIL", years: "2024", url: "https://chilconference.org/" }
-      - { name: "IEEE BHI", years: "2022–2023", url: "https://bhi-bsn-2022.org/" }
-      - { name: "LOD", years: "2021–2022", url: "https://lod2021.icas.cc/" }
-      - { name: "ACML", years: "2021", url: "https://www.acml-conf.org/" }
-      - { name: "IEEE ICMLA", years: "2021–2023", url: "https://www.icmla-conference.org/" }
   editorial_roles:
     - role: "Associate Editor"
       outlets: "PLOS Digital Health · BMC BioData Mining"
