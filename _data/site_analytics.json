@@ -337,57 +337,57 @@
     {
       "name": "United Kingdom",
       "visits": 242,
-      "percentage": 100.0
+      "percentage": 68.8
     },
     {
       "name": "China",
       "visits": 56,
-      "percentage": 23.1
+      "percentage": 15.9
     },
     {
       "name": "United States",
       "visits": 27,
-      "percentage": 11.2
+      "percentage": 7.7
     },
     {
       "name": "India",
       "visits": 17,
-      "percentage": 7.0
+      "percentage": 4.8
     },
     {
       "name": "Nigeria",
       "visits": 3,
-      "percentage": 1.2
+      "percentage": 0.9
     },
     {
       "name": "Sweden",
       "visits": 2,
-      "percentage": 0.8
+      "percentage": 0.6
     },
     {
       "name": "Brazil",
       "visits": 1,
-      "percentage": 0.4
+      "percentage": 0.3
     },
     {
       "name": "Ecuador",
       "visits": 1,
-      "percentage": 0.4
+      "percentage": 0.3
     },
     {
       "name": "Israel",
       "visits": 1,
-      "percentage": 0.4
+      "percentage": 0.3
     },
     {
       "name": "Peru",
       "visits": 1,
-      "percentage": 0.4
+      "percentage": 0.3
     },
     {
       "name": "Russia",
       "visits": 1,
-      "percentage": 0.4
+      "percentage": 0.3
     }
   ],
   "country_totals": {

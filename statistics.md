@@ -27,12 +27,12 @@ permalink: /statistics/
   <ol class="country-statistics">
     {% for country in analytics.countries %}
     <li>
-      <div class="country-statistics-label"><span>{{ country.name }}</span><strong>{{ country.visits }}</strong></div>
+      <div class="country-statistics-label"><span>{{ country.name }}</span><strong>{{ country.visits }} {% if country.visits == 1 %}visit{% else %}visits{% endif %} · {{ country.percentage }}%</strong></div>
       <div class="country-statistics-track" aria-hidden="true"><span style="width: {{ country.percentage }}%"></span></div>
     </li>
     {% endfor %}
   </ol>
-  <p class="small-text">All countries with recorded visits are shown.</p>
+  <p class="small-text">All countries with recorded visits are shown. Bar lengths represent each country’s share of total visits.</p>
   {% else %}
   <p class="statistics-pending">Statistics are now being collected. Aggregated totals and the country breakdown will appear here after the first data update.</p>
   {% endif %}

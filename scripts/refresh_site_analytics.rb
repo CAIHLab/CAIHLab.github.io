@@ -90,12 +90,12 @@ def public_country_rows(country_totals)
   shown = country_totals.select { |_name, visits| visits.positive? }
                         .sort_by { |name, visits| [-visits, name] }
 
-  largest = shown.map(&:last).max.to_i
+  total_visits = shown.sum(&:last)
   shown.map do |name, visits|
     {
       "name" => country_display_name(name),
       "visits" => visits,
-      "percentage" => largest.positive? ? ((visits.to_f / largest) * 100).round(1) : 0
+      "percentage" => total_visits.positive? ? ((visits.to_f / total_visits) * 100).round(1) : 0
     }
   end
 end
