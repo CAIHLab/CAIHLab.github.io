@@ -61,6 +61,7 @@
     summary: "The supplied Web of Science records document peer review of over 200 manuscripts across more than 50 journals and conferences."
     profile: "https://www.webofscience.com/wos/author/record/O-5926-2018"
     conferences:
+      - { name: "CLeaR", years: "2027", url: "https://www.cclear.cc/" }
       - { name: "NeurIPS", years: "2022–2026", url: "https://nips.cc/" }
       - { name: "ICML", years: "2024–2025", url: "https://icml.cc/" }
       - { name: "ICLR", years: "2023, 2025", url: "https://iclr.cc/" }
