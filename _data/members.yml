@@ -63,7 +63,7 @@
     conferences:
       - { name: "CLeaR", years: "2027", url: "https://www.cclear.cc/" }
       - { name: "NeurIPS", years: "2022–2026", url: "https://nips.cc/" }
-      - { name: "ICML", years: "2024–2025", url: "https://icml.cc/" }
+      - { name: "ICML", years: "2024, 2025, 2027", url: "https://icml.cc/" }
       - { name: "ICLR", years: "2023, 2025", url: "https://iclr.cc/" }
       - { name: "AAAI", years: "2024", url: "https://aaai.org/conference/aaai/" }
       - { name: "AISTATS", years: "2022", url: "https://aistats.org/" }
@@ -122,6 +122,21 @@
       - { name: "Supply Chain Analytics", url: "https://www.sciencedirect.com/journal/supply-chain-analytics" }
       - { name: "Transactions on Machine Learning Research", url: "https://jmlr.org/tmlr/" }
       - { name: "Web Intelligence", url: "https://content.iospress.com/journals/web-intelligence" }
+  conference_service:
+    - role: "Area Chair"
+      event: "AI4Science Workshop at NeurIPS 2026"
+      url: "https://ai4sciencecommunity.github.io/neurips26.html"
+    - role: "Area Chair"
+      event: "AI4Science Workshop at ICML 2026"
+      url: "https://ai4sciencecommunity.github.io/icml26"
+    - role: "Session Chair"
+      event: "Tuning for patient-specific care — 47th IEEE EMBC, Copenhagen, 2025"
+    - role: "Area Chair"
+      event: "AI4Science Workshop at ICML 2024"
+      url: "https://ai4sciencecommunity.github.io/icml24.html"
+    - role: "Area Chair"
+      event: "AI4Science Workshop at NeurIPS 2023"
+      url: "https://ai4sciencecommunity.github.io/"
   editorial_roles:
     - role: "Associate Editor"
       outlets: "PLOS Digital Health · BMC BioData Mining"
