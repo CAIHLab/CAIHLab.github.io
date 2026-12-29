@@ -1,12 +1,12 @@
 {
   "tracking_since": "12 November 2026",
   "tracking_start": "2026-11-12",
-  "updated": "28 December 2026",
-  "period_end": "2026-12-27",
-  "visits": 381,
-  "page_views": 836,
-  "visits_display": "381",
-  "page_views_display": "836",
+  "updated": "29 December 2026",
+  "period_end": "2026-12-28",
+  "visits": 393,
+  "page_views": 857,
+  "visits_display": "393",
+  "page_views_display": "857",
   "daily": {
     "2026-11-12": {
       "visits": 20,
@@ -365,29 +365,38 @@
       "countries": {
         "GB": 7
       }
+    },
+    "2026-12-28": {
+      "visits": 12,
+      "page_views": 21,
+      "countries": {
+        "GB": 9,
+        "KR": 1,
+        "SG": 2
+      }
     }
   },
-  "countries_reached": 11,
+  "countries_reached": 13,
   "countries": [
     {
       "name": "United Kingdom",
-      "visits": 271,
-      "percentage": 71.1
+      "visits": 280,
+      "percentage": 71.2
     },
     {
       "name": "China",
       "visits": 56,
-      "percentage": 14.7
+      "percentage": 14.2
     },
     {
       "name": "United States",
       "visits": 27,
-      "percentage": 7.1
+      "percentage": 6.9
     },
     {
       "name": "India",
       "visits": 17,
-      "percentage": 4.5
+      "percentage": 4.3
     },
     {
       "name": "Nigeria",
@@ -396,6 +405,11 @@
     },
     {
       "name": "Sweden",
+      "visits": 2,
+      "percentage": 0.5
+    },
+    {
+      "name": "Singapore",
       "visits": 2,
       "percentage": 0.5
     },
@@ -415,6 +429,11 @@
       "percentage": 0.3
     },
     {
+      "name": "Korea (South)",
+      "visits": 1,
+      "percentage": 0.3
+    },
+    {
       "name": "Peru",
       "visits": 1,
       "percentage": 0.3
@@ -429,13 +448,15 @@
     "BR": 1,
     "CN": 56,
     "EC": 1,
-    "GB": 271,
+    "GB": 280,
     "IL": 1,
     "IN": 17,
+    "KR": 1,
     "NG": 3,
     "PE": 1,
     "RU": 1,
     "SE": 2,
+    "SG": 2,
     "US": 27
   }
 }
