@@ -7,7 +7,7 @@ permalink: /join/
 
 <div class="join-cards" aria-label="Ways to join the lab">
   <article><p class="card-number" aria-hidden="true"></p><h2>PhD</h2><p>Funded, externally funded and self-funded doctoral research.</p></article>
-  <article><p class="card-number" aria-hidden="true"></p><h2>Internships</h2><p>Focused research experience for undergraduate and Master's students.</p></article>
+  <article><p class="card-number" aria-hidden="true"></p><h2>Internships</h2><p>No lab-funded internships are currently available. Identify an eligible external funding route or confirm you can self-fund before emailing.</p></article>
   <article><p class="card-number" aria-hidden="true"></p><h2>Visiting Researchers</h2><p>Research placements and visits for PhD researchers, academics and scholars.</p></article>
   <article><p class="card-number" aria-hidden="true"></p><h2>Fellowships</h2><p>Support for suitable externally funded postdoctoral applications.</p></article>
 </div>
@@ -80,12 +80,13 @@ permalink: /join/
   <details id="visiting-researchers">
     <summary>Internships and Visiting Researchers</summary>
     <div>
-      <p>We welcome enquiries from undergraduate and Master's students, PhD researchers, academics and other researchers interested in spending a period in the lab.</p>
+      <p>The lab does not currently fund internships. You may contact us if you already have funding, have identified a specific external scheme you are eligible to apply for, or can self-fund. You do not need an award in hand to enquire about hosting for an identified scheme.</p>
       <p>Visits and internships should have a clear research objective and alignment with the lab's research areas. Applicants may be supported through their university, government, scholarship programme, fellowship, employer or personal funding.</p>
       <h3>Selected mobility and visiting routes</h3>
+      <p>These are external routes, not funding offered by CAIH Lab. Undergraduate and Master’s students can also ask their home university’s mobility or placements office about internship funding.</p>
       <div class="funding-grid">
         <article><h3>north2north mobility</h3><p>UArctic mobility for eligible students at participating institutions, including semester exchanges, shorter research activity and some placements. Grants and tuition waivers are limited, do not cover every cost and depend on the home and host countries; applicants should check with their institutional coordinator.</p><a href="https://www.uarctic.org/activities/north2north/what-north2north-is-and-how-it-works/" target="_blank" rel="noopener noreferrer">Explore north2north</a></article>
-        <article><h3>Commonwealth Split-site Scholarships</h3><p>A route listed by Strathclyde for eligible PhD candidates from low- and middle-income Commonwealth countries to undertake a period of research at a UK university. Applicants must follow the current Commonwealth and institutional eligibility requirements.</p><a href="https://cscuk.fcdo.gov.uk/scholarships/commonwealth-split-site-scholarships-for-low-and-middle-income-countries/" target="_blank" rel="noopener noreferrer">Explore the scheme</a></article>
+        <article><h3>Commonwealth Split-site Scholarships (PhD only)</h3><p>A route listed by Strathclyde for eligible PhD candidates from low- and middle-income Commonwealth countries to undertake a period of research at a UK university. Applicants must follow the current Commonwealth and institutional eligibility requirements.</p><a href="https://cscuk.fcdo.gov.uk/scholarships/commonwealth-split-site-scholarships-for-low-and-middle-income-countries/" target="_blank" rel="noopener noreferrer">Explore the scheme</a></article>
       </div>
     </div>
   </details>
@@ -111,6 +112,7 @@ permalink: /join/
       <li>for external funding, the funding scheme and application deadline.</li>
     </ul>
     <p class="small-text"><strong>Funding status:</strong> funded, external funding identified, external funding awarded or self-funded.</p>
+    <p class="funding-note"><strong>Internship enquiries:</strong> Please email only if you have secured funding, identified an eligible external scheme, or can cover the costs yourself. For external funding, include the scheme name, link and application deadline. Please do not email to ask whether the lab can fund your internship.</p>
     <a class="button" href="mailto:vinod.chauhan@strath.ac.uk">Contact the lab</a>
   </div>
 </section>
