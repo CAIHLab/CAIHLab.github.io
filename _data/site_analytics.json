@@ -1,12 +1,12 @@
 {
   "tracking_since": "12 November 2026",
   "tracking_start": "2026-11-12",
-  "updated": "29 December 2026",
-  "period_end": "2026-12-28",
-  "visits": 393,
-  "page_views": 857,
-  "visits_display": "393",
-  "page_views_display": "857",
+  "updated": "30 December 2026",
+  "period_end": "2026-12-29",
+  "visits": 401,
+  "page_views": 869,
+  "visits_display": "401",
+  "page_views_display": "869",
   "daily": {
     "2026-11-12": {
       "visits": 20,
@@ -374,34 +374,41 @@
         "KR": 1,
         "SG": 2
       }
+    },
+    "2026-12-29": {
+      "visits": 8,
+      "page_views": 12,
+      "countries": {
+        "GB": 8
+      }
     }
   },
   "countries_reached": 13,
   "countries": [
     {
       "name": "United Kingdom",
-      "visits": 280,
-      "percentage": 71.2
+      "visits": 288,
+      "percentage": 71.8
     },
     {
       "name": "China",
       "visits": 56,
-      "percentage": 14.2
+      "percentage": 14.0
     },
     {
       "name": "United States",
       "visits": 27,
-      "percentage": 6.9
+      "percentage": 6.7
     },
     {
       "name": "India",
       "visits": 17,
-      "percentage": 4.3
+      "percentage": 4.2
     },
     {
       "name": "Nigeria",
       "visits": 3,
-      "percentage": 0.8
+      "percentage": 0.7
     },
     {
       "name": "Sweden",
@@ -416,39 +423,39 @@
     {
       "name": "Brazil",
       "visits": 1,
-      "percentage": 0.3
+      "percentage": 0.2
     },
     {
       "name": "Ecuador",
       "visits": 1,
-      "percentage": 0.3
+      "percentage": 0.2
     },
     {
       "name": "Israel",
       "visits": 1,
-      "percentage": 0.3
+      "percentage": 0.2
     },
     {
       "name": "Korea (South)",
       "visits": 1,
-      "percentage": 0.3
+      "percentage": 0.2
     },
     {
       "name": "Peru",
       "visits": 1,
-      "percentage": 0.3
+      "percentage": 0.2
     },
     {
       "name": "Russia",
       "visits": 1,
-      "percentage": 0.3
+      "percentage": 0.2
     }
   ],
   "country_totals": {
     "BR": 1,
     "CN": 56,
     "EC": 1,
-    "GB": 280,
+    "GB": 288,
     "IL": 1,
     "IN": 17,
     "KR": 1,
